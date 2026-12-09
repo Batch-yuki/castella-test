@@ -3,11 +3,227 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>カステラのきもち_テストサイト</title>
+  <title>カステラのきもち｜大阪のベビーカステラ専門店キッチンカー</title>
+  <meta name="description" content="かわいいわんこが目印の、ベビーカステラ専門店「カステラのきもち」。大阪を中心にキッチンカーで出店中。サクふわ、やさしい味のベビーカステラをお届けします。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@700&family=Montserrat:wght@600&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <h1>GitHub Pages テスト</h1>
-  <img src="./img/test.jpg" alt="テスト画像">
+
+<div class="layout">
+
+  <!-- ===== PC用 左側：大きなロゴ（スマホでは非表示） ===== -->
+  <div class="side side--left">
+    <div class="side__logo">
+      <span class="logo-mark logo-mark--large" aria-hidden="true">ロゴ</span>
+      <p class="side__name">カステラのきもち</p>
+      <p class="side__catch">かわいいわんこが目印の<br>ベビーカステラ専門店</p>
+    </div>
+  </div>
+
+  <!-- ===== 中央：ページ本体（スマホ幅） ===== -->
+  <div class="page">
+
+    <!-- ヘッダー -->
+    <header class="header">
+      <a href="#top" class="header__logo">
+        <span class="logo-mark" aria-hidden="true">ロゴ</span>
+        <span class="header__name">カステラのきもち</span>
+      </a>
+      <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="top">
+
+      <!-- ===== 01 ファーストビュー ===== -->
+      <section class="hero">
+        <div class="ph ph--hero">メインビジュアル<br>（焼きたてのベビーカステラ／キッチンカー外観）</div>
+        <p class="hero__lead">かわいいわんこが目印の<br>ベビーカステラ専門店</p>
+        <h1 class="hero__title">サクふわ、<br>やさしい味。</h1>
+        <div class="hero__badge">
+          <p class="hero__badge-small">＼ キッチンカーで出店中 ／</p>
+          <p class="hero__badge-main">大阪を中心に<br>イベント・マルシェへ</p>
+        </div>
+        <p class="hero__text">ベビーカステラ専門店<br>「カステラのきもち」です。<br>素材にこだわって焼き上げた、<br>サクサクふわふわのベビーカステラ。<br>今までのベビーカステラに<br>満足できなかった方にも、<br>ぜひ一度味わってほしい、<br>やさしい味です。</p>
+        <a href="https://www.instagram.com/kimochi.osaka/" class="btn hero__btn" target="_blank" rel="noopener">出店情報をInstagramで見る</a>
+      </section>
+
+      <!-- ===== 02 こだわり ===== -->
+      <section class="section section--brand" id="kodawari">
+        <div class="section__head">
+          <p class="section__en">&gt; OUR COMMITMENT &lt;</p>
+          <h2 class="section__title">カステラのきもちの<br>こだわり</h2>
+        </div>
+        <div class="points">
+          <article class="point">
+            <p class="point__tag point__tag--1">POINT 1</p>
+            <h3 class="point__title">素材へのこだわり</h3>
+            <div class="ph ph--point">写真</div>
+            <p class="point__text">小麦粉・牛乳・卵、すべてにこだわって、<br>ひとつひとつ丁寧に焼き上げています。</p>
+            <p class="todo">[産地や銘柄など載せられる情報があればクライアントに確認]</p>
+          </article>
+          <article class="point">
+            <p class="point__tag point__tag--2">POINT 2</p>
+            <h3 class="point__title">サクサクふわふわ食感</h3>
+            <div class="ph ph--point">写真</div>
+            <p class="point__text">外はサクッと、中はふんわり。<br>焼きたてならではの食感をお楽しみください。</p>
+          </article>
+          <article class="point">
+            <p class="point__tag point__tag--3">POINT 3</p>
+            <h3 class="point__title">はちみつ不使用</h3>
+            <div class="ph ph--point">写真（親子で食べている様子など）</div>
+            <p class="point__text">はちみつ不使用だから、小さなお子さまも安心。<br>幅広い世代の方に召し上がっていただけます。</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== 03 メニュー ===== -->
+      <section class="section" id="menu">
+        <div class="section__head">
+          <p class="section__en">&gt; MENU &lt;</p>
+          <h2 class="section__title">メニュー</h2>
+        </div>
+        <ul class="menu-list">
+          <li class="menu-card">
+            <span class="menu-card__badge">定番</span>
+            <div class="ph ph--square">商品写真</div>
+            <h3 class="menu-card__name">プレーン</h3>
+            <p class="menu-card__count">[○]個入り</p>
+            <p class="menu-card__price"><span class="yen">¥</span>[000]</p>
+          </li>
+          <li class="menu-card">
+            <div class="ph ph--square">商品写真</div>
+            <h3 class="menu-card__name">[商品名]</h3>
+            <p class="menu-card__count">[○]個入り</p>
+            <p class="menu-card__price"><span class="yen">¥</span>[000]</p>
+          </li>
+          <li class="menu-card">
+            <div class="ph ph--square">商品写真</div>
+            <h3 class="menu-card__name">[商品名]</h3>
+            <p class="menu-card__count">[○]個入り</p>
+            <p class="menu-card__price"><span class="yen">¥</span>[000]</p>
+          </li>
+          <li class="menu-card">
+            <span class="menu-card__badge menu-card__badge--season">季節限定</span>
+            <div class="ph ph--square">商品写真</div>
+            <h3 class="menu-card__name">[商品名]</h3>
+            <p class="menu-card__count">[○]個入り</p>
+            <p class="menu-card__price"><span class="yen">¥</span>[000]</p>
+          </li>
+        </ul>
+        <p class="note">※イベントにより内容・価格が変わる場合があります</p>
+      </section>
+
+      <!-- ===== 04 出店情報 ===== -->
+      <section class="section section--tint" id="schedule">
+        <div class="section__head">
+          <p class="section__en">&gt; SCHEDULE &lt;</p>
+          <h2 class="section__title">出店情報</h2>
+        </div>
+        <div class="box">
+          <h3 class="box__title">最新の出店予定は<br>Instagramで！</h3>
+          <p class="box__text">出店場所・日時はInstagramの<br>ストーリーとハイライト「予定」で<br>お知らせしています。</p>
+          <a href="https://www.instagram.com/kimochi.osaka/" class="btn" target="_blank" rel="noopener">Instagramをフォローする</a>
+        </div>
+
+        <h3 class="sub-title">これまでの主な出店実績</h3>
+        <ul class="past-list">
+          <li>KANSAI CAMPINGCAR FESTIVAL<small>神戸</small></li>
+          <li>みのおわんわんモール<small>箕面</small></li>
+          <li>ナイト★マーケット</li>
+          <li>多文化交流フェスティバル</li>
+          <li class="todo">[その他、クライアントに確認]</li>
+        </ul>
+        <div class="gallery-scroll" aria-label="出店風景の写真">
+          <div class="ph ph--photo">出店風景1</div>
+          <div class="ph ph--photo">出店風景2</div>
+          <div class="ph ph--photo">出店風景3</div>
+        </div>
+      </section>
+
+      <!-- ===== 05 出店のご依頼 ===== -->
+      <section class="section" id="request">
+        <div class="section__head">
+          <p class="section__en">&gt; FOR ORGANIZERS &lt;</p>
+          <h2 class="section__title">イベント・マルシェ<br>主催者さまへ</h2>
+        </div>
+        <div class="box box--line">
+          <p class="box__text">キッチンカーの出店依頼を<br>受け付けています。</p>
+          <dl class="info">
+            <div><dt>対応エリア</dt><dd class="todo">[要確認]</dd></div>
+            <div><dt>必要スペース</dt><dd class="todo">[要確認]</dd></div>
+            <div><dt>電源</dt><dd class="todo">[要確認]</dd></div>
+          </dl>
+          <a href="https://ig.me/m/kimochi.osaka" class="btn" target="_blank" rel="noopener">InstagramのDMで相談する</a>
+        </div>
+      </section>
+
+      <!-- ===== 06 Instagram ===== -->
+      <section class="section section--tint" id="instagram">
+        <div class="section__head">
+          <p class="section__en">&gt; INSTAGRAM &lt;</p>
+          <h2 class="section__title">@kimochi.osaka</h2>
+        </div>
+        <ul class="insta-grid">
+          <li class="ph ph--square">投稿</li>
+          <li class="ph ph--square">投稿</li>
+          <li class="ph ph--square">投稿</li>
+          <li class="ph ph--square">投稿</li>
+          <li class="ph ph--square">投稿</li>
+          <li class="ph ph--square">投稿</li>
+        </ul>
+        <p class="note todo">※写真を手動で並べる（更新不要・安定）か、<br>埋め込みにするかは要検討</p>
+        <div class="center">
+          <a href="https://www.instagram.com/kimochi.osaka/" class="btn btn--outline" target="_blank" rel="noopener">Instagramをもっと見る</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <span class="logo-mark" aria-hidden="true">ロゴ</span>
+      <p class="footer__name">カステラのきもち</p>
+      <a href="https://www.instagram.com/kimochi.osaka/" class="footer__link" target="_blank" rel="noopener">Instagram @kimochi.osaka</a>
+      <p class="footer__copy"><small>&copy; カステラのきもち</small></p>
+    </footer>
+
+  </div><!-- /.page -->
+
+  <!-- ===== ナビ（スマホ：メニューボタンで開く／PC：右側に常時表示） ===== -->
+  <div class="side side--right">
+    <nav class="nav" id="global-nav">
+      <ul class="nav__list">
+        <li><a href="#kodawari"><span class="nav__num">01</span><span class="nav__en">OUR COMMITMENT</span><span class="nav__ja">こだわり</span></a></li>
+        <li><a href="#menu"><span class="nav__num">02</span><span class="nav__en">MENU</span><span class="nav__ja">メニュー</span></a></li>
+        <li><a href="#schedule"><span class="nav__num">03</span><span class="nav__en">SCHEDULE</span><span class="nav__ja">出店情報</span></a></li>
+        <li><a href="#request"><span class="nav__num">04</span><span class="nav__en">FOR ORGANIZERS</span><span class="nav__ja">出店のご依頼</span></a></li>
+        <li><a href="#instagram"><span class="nav__num">05</span><span class="nav__en">INSTAGRAM</span><span class="nav__ja">Instagram</span></a></li>
+      </ul>
+      <a href="https://www.instagram.com/kimochi.osaka/" class="btn btn--cta" target="_blank" rel="noopener">出店予定をチェック</a>
+    </nav>
+  </div>
+
+</div><!-- /.layout -->
+
+<!-- スマホ用 追従ボタン -->
+<a href="https://www.instagram.com/kimochi.osaka/" class="fixed-cta" target="_blank" rel="noopener">出店予定をチェック</a>
+
+<script>
+  // ハンバーガーメニュー開閉（スマホのみ）
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('.nav');
+  const setOpen = (open) => {
+    btn.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
+    document.body.classList.toggle('is-menu-open', open);
+  };
+  btn.addEventListener('click', () => setOpen(btn.getAttribute('aria-expanded') !== 'true'));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+</script>
 </body>
 </html>
