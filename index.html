@@ -8,6 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@700&family=Montserrat:wght@600&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="./img/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="./img/logo.png">
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
@@ -17,7 +19,7 @@
   <!-- ===== PC用 左側：大きなロゴ（スマホでは非表示） ===== -->
   <div class="side side--left">
     <div class="side__logo">
-      <span class="logo-mark logo-mark--large" aria-hidden="true">ロゴ</span>
+      <img src="./img/logo-square.png" class="logo-mark logo-mark--large" alt="" width="1080" height="1080">
       <p class="side__name">カステラのきもち</p>
       <p class="side__catch">かわいいわんこが目印の<br>ベビーカステラ専門店</p>
     </div>
@@ -29,7 +31,7 @@
     <!-- ヘッダー -->
     <header class="header">
       <a href="#top" class="header__logo">
-        <span class="logo-mark" aria-hidden="true">ロゴ</span>
+        <img src="./img/logo-square.png" class="logo-mark" alt="" width="1080" height="1080">
         <span class="header__name">カステラのきもち</span>
       </a>
       <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
@@ -41,7 +43,8 @@
 
       <!-- ===== 01 ファーストビュー ===== -->
       <section class="hero">
-        <div class="ph ph--hero">メインビジュアル<br>（焼きたてのベビーカステラ／キッチンカー外観）</div>
+        <!-- 仮画像：本番ではメインビジュアル（焼きたて／キッチンカー外観）に差し替え -->
+        <img src="./img/photo-castella-plate.jpg" class="ph ph--hero ph--plate" alt="木のお皿に盛ったベビーカステラと、カステラのきもちの紙袋" width="1899" height="2477">
         <p class="hero__lead">かわいいわんこが目印の<br>ベビーカステラ専門店</p>
         <h1 class="hero__title">サクふわ、<br>やさしい味。</h1>
         <div class="hero__badge">
@@ -62,14 +65,14 @@
           <article class="point">
             <p class="point__tag point__tag--1">POINT 1</p>
             <h3 class="point__title">素材へのこだわり</h3>
-            <div class="ph ph--point">写真</div>
+            <div class="ph ph--point">写真（素材：小麦粉・牛乳・卵など）</div>
             <p class="point__text">小麦粉・牛乳・卵、すべてにこだわって、<br>ひとつひとつ丁寧に焼き上げています。</p>
             <p class="todo">[産地や銘柄など載せられる情報があればクライアントに確認]</p>
           </article>
           <article class="point">
             <p class="point__tag point__tag--2">POINT 2</p>
             <h3 class="point__title">サクサクふわふわ食感</h3>
-            <div class="ph ph--point">写真</div>
+            <img src="./img/photo-castella-closeup.jpg" class="ph ph--point" alt="焼きたてのベビーカステラのアップ" width="959" height="1705" loading="lazy">
             <p class="point__text">外はサクッと、中はふんわり。<br>焼きたてならではの食感をお楽しみください。</p>
           </article>
           <article class="point">
@@ -90,7 +93,8 @@
         <ul class="menu-list">
           <li class="menu-card">
             <span class="menu-card__badge">定番</span>
-            <div class="ph ph--square">商品写真</div>
+            <!-- 仮画像：プレーンの商品写真に差し替え -->
+            <img src="./img/photo-castella-closeup.jpg" class="ph ph--square" alt="プレーンのベビーカステラ" width="959" height="1705" loading="lazy">
             <h3 class="menu-card__name">プレーン</h3>
             <p class="menu-card__count">[○]個入り</p>
             <p class="menu-card__price"><span class="yen">¥</span>[000]</p>
@@ -169,9 +173,10 @@
           <h2 class="section__title">@kimochi.osaka</h2>
         </div>
         <ul class="insta-grid">
-          <li class="ph ph--square">投稿</li>
-          <li class="ph ph--square">投稿</li>
-          <li class="ph ph--square">投稿</li>
+          <!-- 仮画像：Instagramの投稿写真に差し替え -->
+          <li><img src="./img/flyer-baby-castella.png" class="ph ph--square ph--top" alt="ベビーカステラのチラシ" width="1414" height="2000" loading="lazy"></li>
+          <li><img src="./img/photo-castella-plate.jpg" class="ph ph--square ph--plate" alt="お皿に盛ったベビーカステラ" width="1899" height="2477" loading="lazy"></li>
+          <li><img src="./img/photo-castella-closeup.jpg" class="ph ph--square" alt="ベビーカステラのアップ" width="959" height="1705" loading="lazy"></li>
           <li class="ph ph--square">投稿</li>
           <li class="ph ph--square">投稿</li>
           <li class="ph ph--square">投稿</li>
@@ -186,7 +191,7 @@
 
     <!-- フッター -->
     <footer class="footer">
-      <span class="logo-mark" aria-hidden="true">ロゴ</span>
+      <img src="./img/logo-square.png" class="logo-mark" alt="" width="1080" height="1080">
       <p class="footer__name">カステラのきもち</p>
       <a href="https://www.instagram.com/kimochi.osaka/" class="footer__link" target="_blank" rel="noopener">Instagram @kimochi.osaka</a>
       <p class="footer__copy"><small>&copy; カステラのきもち</small></p>

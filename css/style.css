@@ -129,6 +129,21 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .logo-mark--large { width: 120px; height: 120px; font-size: .9rem; }
 
+/* 画像を入れたとき（.ph / .logo-mark を img に付けた場合） */
+img.ph {
+  width: 100%;
+  height: auto;
+  padding: 0;
+  object-fit: cover;          /* 枠の比率に合わせて切り抜く */
+}
+.ph--plate { object-position: center 75%; }   /* お皿の部分を見せる */
+.ph--top   { object-position: center top; }   /* 上の部分を見せる */
+img.logo-mark {
+  padding: 3px;
+  object-fit: contain;        /* ロゴの文字が切れないように全体を表示 */
+  background: #fff;
+}
+
 /* ---------- ボタン ---------- */
 .btn {
   display: inline-flex;
