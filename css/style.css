@@ -4,7 +4,7 @@
    参考：neco-oshikatsu.studio.site/lp/about
    ---------------------------------------------------------
    ・スマホファースト（基本スタイル = スマホ）
-   ・600px〜 ：ブランドカラーの背景の中央にページを表示
+   ・600px〜 ：クリーム色の背景の中央にページを表示
    ・1080px〜：左に大きなロゴ、右に追従メニューを表示
    ---------------------------------------------------------
    ★デザイン調整はまず「デザイン設定」の変数を変えるだけでOK
@@ -14,23 +14,43 @@
 :root {
   /* メインカラー（カステラの焼き色）
      → PC背景・見出し・文字・ボタンなど、ほぼ全体に使う色 */
-  --color-brand:       #c27330;
-  --color-brand-dark:  #9a5722;   /* ボタンの影など */
-  --color-text:        #8a4f1f;   /* 本文の文字色（ブランドの濃い色） */
+  --color-brand:       #fde25f;   /* 黄色（公式ショップのボタン色）  旧：#c27330 */
+  --color-brand-dark:  #e3c33f;   /* ボタンの影など（黄色の濃い色） */
+  --color-text:        #5e3611;   /* 本文の文字色（こげ茶） */
+  --color-strong:      #5e3611;   /* 見出し・価格・枠線など、白背景で目立たせる色 */
+  --color-on-brand:    #5e3611;   /* 黄色の上にのせる文字色 */
 
   /* 背景色 */
   --color-bg:          #ffffff;   /* ページ本体 */
-  --color-tint:        #faf4ea;   /* 薄い色のセクション */
-  --color-tint-strong: #f6e7cf;   /* 囲みの中の薄い色 */
+  --color-pc-bg:       #f2ecd3;   /* PC表示のページ外の背景（黄色のセクションと区別するためクリーム） */
+  --color-tint:        #fff8db;   /* 薄い色のセクション */
+  --color-tint-strong: #f2ecd3;   /* 囲みの中の薄い色 */
 
   /* アクセントカラー（POINTタグ・バッジなど） */
-  --color-accent-1:    #f5b82e;   /* たまご色 */
-  --color-accent-2:    #ef8a5b;   /* オレンジ */
-  --color-accent-3:    #7cbf6b;   /* グリーン */
-  --color-cta:         #ea5f48;   /* 一番押してほしいボタン */
+  --color-accent-1:    #ccb485;   /* ベージュ */
+  --color-accent-2:    #8e6c4d;   /* ブラウン */
+  --color-accent-3:    #94734a;   /* ライトブラウン */
+  --color-cta:         #fd5f5f;   /* 一番押してほしいボタン */
   --color-todo:        #e0402c;   /* 要確認テキスト */
 
-  --color-placeholder: #f3e9da;   /* 仮画像の背景 */
+  --color-placeholder: #f8f5ed;   /* 仮画像の背景 */
+
+  /* 公式ショップ（decarnerocaste.net）で使われている色
+     → 本サイトと色味をそろえたい箇所で使う */
+  --color-shop-base:         #5e3611;   /* 基本の文字色（こげ茶） */
+  --color-shop-brown:        #8e6c4d;   /* 「限定」バッジ */
+  --color-shop-brown-light:  #94734a;   /* 日付・キャッチコピーの文字 */
+  --color-shop-beige:        #ccb485;   /* カテゴリタグ・スクロールバー */
+  --color-shop-beige-mute:   #99855f;   /* 入力欄のプレースホルダー文字 */
+  --color-shop-yellow:       #fde25f;   /* ボタン・カートの数字 */
+  --color-shop-yellow-soft:  #ffe56f;   /* 黄色（サイトの変数） */
+  --color-shop-yellow-light: #fff8db;   /* 薄い黄色の囲み・表 */
+  --color-shop-cream:        #f2ecd3;   /* 入力欄・表の見出し背景 */
+  --color-shop-cream-deep:   #ede3b7;   /* スマホメニュー・検索欄 */
+  --color-shop-greige:       #ede6dd;   /* ヘッダーのお知らせ帯 */
+  --color-shop-ivory:        #f8f5ed;   /* 画像の背景 */
+  --color-shop-red:          #fd5f5f;   /* 「NEW」バッジ */
+  --color-shop-red-strong:   #fc4747;   /* 赤（サイトの変数） */
 
   /* フォント */
   --font-ja:  "Noto Sans JP", "Hiragino Sans", sans-serif;    /* 日本語 */
@@ -86,7 +106,7 @@ img { max-width: 100%; height: auto; display: block; }
   padding: 12px;
   font-size: .75rem;
   line-height: 1.6;
-  color: var(--color-brand);
+  color: var(--color-strong);
   background: var(--color-placeholder);
   border-radius: var(--radius-card);
 }
@@ -104,7 +124,7 @@ img { max-width: 100%; height: auto; display: block; }
   height: 40px;
   border-radius: 50%;
   font-size: .6rem;
-  color: var(--color-brand);
+  color: var(--color-strong);
   background: var(--color-placeholder);
 }
 .logo-mark--large { width: 120px; height: 120px; font-size: .9rem; }
@@ -119,7 +139,7 @@ img { max-width: 100%; height: auto; display: block; }
   padding: 0 24px;
   border-radius: 999px;
   font-weight: 700;
-  color: #fff;
+  color: var(--color-on-brand);
   text-decoration: none;
   background: var(--color-brand);
   box-shadow: 0 4px 0 var(--color-brand-dark);
@@ -127,12 +147,12 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--color-brand-dark); }
 .btn--outline {
-  color: var(--color-brand);
+  color: var(--color-strong);
   background: #fff;
-  border: var(--border) solid var(--color-brand);
+  border: var(--border) solid var(--color-strong);
   box-shadow: none;
 }
-.btn--cta { background: var(--color-cta); box-shadow: 0 4px 0 rgba(0,0,0,.18); }
+.btn--cta { color: #fff; background: var(--color-cta); box-shadow: 0 4px 0 rgba(0,0,0,.18); }
 
 /* =========================================================
    レイアウト
@@ -178,7 +198,7 @@ img { max-width: 100%; height: auto; display: block; }
   width: 18px;
   height: 2px;
   border-radius: 2px;
-  background: #fff;
+  background: var(--color-on-brand);
   transition: transform .25s, opacity .25s;
 }
 .menu-btn span:nth-child(1) { top: 16px; }
@@ -195,7 +215,7 @@ img { max-width: 100%; height: auto; display: block; }
   z-index: 200;
   padding: 24px var(--gutter) 40px;
   overflow-y: auto;
-  color: #fff;
+  color: var(--color-on-brand);
   background: var(--color-brand);
   visibility: hidden;
   opacity: 0;
@@ -211,7 +231,7 @@ img { max-width: 100%; height: auto; display: block; }
   column-gap: 8px;
   padding: 14px 32px 14px 0;
   text-decoration: none;
-  border-bottom: 2px dashed rgba(255, 255, 255, .5);
+  border-bottom: 2px dashed rgba(94, 54, 17, .3);
 }
 /* 右端の丸い矢印 */
 .nav__list a::after {
@@ -234,8 +254,8 @@ img { max-width: 100%; height: auto; display: block; }
   width: 6px;
   height: 6px;
   margin-top: -3px;
-  border-top: 2px solid var(--color-brand);
-  border-right: 2px solid var(--color-brand);
+  border-top: 2px solid var(--color-strong);
+  border-right: 2px solid var(--color-strong);
   transform: rotate(45deg);
 }
 .nav__num {
@@ -267,7 +287,7 @@ img { max-width: 100%; height: auto; display: block; }
   border-radius: var(--radius-section) var(--radius-section) 0 0;
 }
 .section--tint  { background: var(--color-tint); }
-.section--brand { color: #fff; background: var(--color-brand); }
+.section--brand { color: var(--color-on-brand); background: var(--color-brand); }
 .section + .section { margin-top: -1px; }
 
 .section__head { margin-bottom: 32px; text-align: center; }
@@ -315,7 +335,7 @@ img { max-width: 100%; height: auto; display: block; }
 .hero__badge {
   position: relative;
   padding: 18px 16px;
-  color: #fff;
+  color: var(--color-on-brand);
   border-radius: var(--radius-card);
   background:
     radial-gradient(circle at 12% 30%, var(--color-accent-1) 0 4px, transparent 5px),
@@ -355,12 +375,12 @@ img { max-width: 100%; height: auto; display: block; }
   color: #fff;
   border-radius: 10px 0 10px 0;
 }
-.point__tag--1 { background: var(--color-accent-1); }
+.point__tag--1 { color: var(--color-on-brand); background: var(--color-accent-1); }
 .point__tag--2 { background: var(--color-accent-2); }
 .point__tag--3 { background: var(--color-accent-3); }
 .point__title {
   font-size: var(--fs-h3);
-  color: var(--color-brand);
+  color: var(--color-strong);
 }
 .point__text { font-size: .85rem; }
 .point .todo { margin-top: 6px; }
@@ -374,7 +394,7 @@ img { max-width: 100%; height: auto; display: block; }
 .menu-card {
   position: relative;
   padding: 10px 10px 12px;
-  border: var(--border) solid var(--color-brand);
+  border: var(--border) solid var(--color-strong);
   border-radius: var(--radius-card);
 }
 .menu-card .ph { border-radius: 10px; }
@@ -401,14 +421,14 @@ img { max-width: 100%; height: auto; display: block; }
   margin-top: 4px;
   padding-top: 6px;
   font-size: .75rem;
-  border-top: 2px dashed var(--color-brand);
+  border-top: 2px dashed var(--color-strong);
 }
 .menu-card__price {
   font-family: var(--font-num);
   font-size: 1.8rem;
   line-height: 1.1;
   text-align: right;
-  color: var(--color-brand);
+  color: var(--color-strong);
 }
 .menu-card__price .yen { font-size: 1.1rem; margin-right: 2px; }
 
@@ -419,11 +439,11 @@ img { max-width: 100%; height: auto; display: block; }
   background: #fff;
   border-radius: var(--radius-card);
 }
-.box--line { border: var(--border) solid var(--color-brand); }
+.box--line { border: var(--border) solid var(--color-strong); }
 .box__title {
   font-size: 1.25rem;
   line-height: 1.5;
-  color: var(--color-brand);
+  color: var(--color-strong);
 }
 .box__text {
   margin: 12px 0 24px;
@@ -436,7 +456,7 @@ img { max-width: 100%; height: auto; display: block; }
   gap: 4px 8px;
   padding: 12px 4px;
   font-size: .9rem;
-  border-bottom: 2px dashed var(--color-brand);
+  border-bottom: 2px dashed var(--color-strong);
 }
 .past-list li::before {
   content: "";
@@ -448,7 +468,7 @@ img { max-width: 100%; height: auto; display: block; }
 .past-list small {
   padding: 0 8px;
   font-size: .7rem;
-  color: #fff;
+  color: var(--color-on-brand);
   border-radius: 999px;
   background: var(--color-brand);
 }
@@ -496,7 +516,7 @@ img { max-width: 100%; height: auto; display: block; }
   gap: 6px;
   justify-items: center;
   padding: 48px var(--gutter) 110px; /* 下は追従ボタン分 */
-  color: #fff;
+  color: var(--color-on-brand);
   font-size: .85rem;
   background: var(--color-brand);
   border-radius: var(--radius-section) var(--radius-section) 0 0;
@@ -528,12 +548,12 @@ img { max-width: 100%; height: auto; display: block; }
    600px〜：ブランドカラーの背景の中央にページを表示
    ========================================================= */
 @media (min-width: 600px) {
-  body { background: var(--color-brand); }
+  body { background: var(--color-pc-bg); }
   .page {
     max-width: var(--page-width);
     margin: 0 auto;
     background: var(--color-bg);
-    box-shadow: 0 0 0 1px rgba(0,0,0,.03);
+    box-shadow: 0 0 24px rgba(94, 54, 17, .12);   /* ページを少し浮かせる影 */
   }
   .nav {
     left: 50%;
@@ -561,7 +581,7 @@ img { max-width: 100%; height: auto; display: block; }
     justify-content: center;
     height: 100vh;
     padding: 40px;
-    color: #fff;
+    color: var(--color-on-brand);
   }
   .side__logo { text-align: center; }
   .side__logo .logo-mark { margin: 0 auto 20px; background: #fff; }
